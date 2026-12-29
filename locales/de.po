@@ -1,0 +1,512 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: mediadl (4.5.15)\n"
+"POT-Creation-Date: 2026-12-29 08:35+0100\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.5\n"
+
+msgctxt "app"
+msgid "appDesc"
+msgstr ""
+"Videos und Bilder von Twitter oder TweetDeck mit nur einem Klick "
+"herunterladen."
+
+msgctxt "app"
+msgid "appName"
+msgstr "MediaDL"
+
+#: src/helpers/notificationConfig.ts:123
+msgctxt "notification:download"
+msgid "API Rate limit exceeded."
+msgstr "API-Ratenlimit überschritten."
+
+#: src/helpers/notificationConfig.ts:70
+msgctxt "notification:download"
+msgid "Download failed"
+msgstr "Download fehlgeschlagen"
+
+#: src/helpers/notificationConfig.ts:63
+msgctxt "notification:download"
+msgid "Media in {{account}}({{tweet-id}}) download failed."
+msgstr "Download der Medien in {{account}} ({{tweet-id}}) fehlgeschlagen."
+
+#: src/helpers/notificationConfig.ts:122
+msgctxt "notification:download"
+msgid "Too many requests"
+msgstr "Zu viele Anfragen"
+
+#: src/helpers/notificationConfig.ts:184
+msgctxt "notification:parseTweetInfo"
+msgid "Failed to parse tweet information"
+msgstr "Tweet-Informationen konnten nicht analysiert werden"
+
+#: src/helpers/notificationConfig.ts:188
+msgctxt "notification:parseTweetInfo"
+msgid "Failed to parse tweet information. Please report bug to developer."
+msgstr ""
+"Tweet-Informationen konnten nicht analysiert werden. Bitte melden Sie den "
+"Fehler dem Entwickler."
+
+#: src/helpers/notificationButton.ts:19
+msgctxt "notification:tweet:button"
+msgid "Retry"
+msgstr "Erneut versuchen"
+
+#: src/helpers/notificationButton.ts:11
+msgctxt "notification:tweet:button"
+msgid "View"
+msgstr "Anzeigen"
+
+#: src/helpers/notificationConfig.ts:158
+msgctxt "notification:tweetFetch"
+msgid "Forbidden"
+msgstr "Zugriff verweigert"
+
+#: src/helpers/notificationConfig.ts:146
+msgctxt "notification:tweetFetch"
+msgid "Please check your login session and your permission."
+msgstr "Bitte prüfen Sie Ihre Anmeldungssitzung und Berechtigungen."
+
+#: src/helpers/notificationConfig.ts:174
+msgctxt "notification:tweetFetch"
+msgid "Please contact with developer."
+msgstr "Bitte kontaktieren Sie den Entwickler."
+
+#: src/helpers/notificationConfig.ts:133
+msgctxt "notification:tweetFetch"
+msgid "Reopen the post on X and try again."
+msgstr ""
+
+#: src/helpers/notificationConfig.ts:132
+msgctxt "notification:tweetFetch"
+msgid "The tweet cannot be found"
+msgstr "Der Tweet konnte nicht gefunden werden"
+
+#: src/helpers/notificationConfig.ts:145
+msgctxt "notification:tweetFetch"
+msgid "Unauthorized"
+msgstr "Nicht autorisiert"
+
+#: src/helpers/notificationConfig.ts:171
+msgctxt "notification:tweetFetch"
+msgid "Unknown Error ({{code}})"
+msgstr "Unbekannter Fehler ({{code}})"
+
+#: src/helpers/notificationConfig.ts:159
+msgctxt "notification:tweetFetch"
+msgid "Your login session might be expired, please refresh the session."
+msgstr ""
+"Ihre Sitzung ist möglicherweise abgelaufen. Bitte aktualisieren Sie die "
+"Sitzung."
+
+#: src/pages/components/About.tsx:91
+msgctxt "options:about"
+msgid "Clean Cache"
+msgstr "Cache leeren"
+
+#: src/pages/components/About.tsx:46
+msgctxt "options:about"
+msgid "Privacy policy"
+msgstr "Datenschutzrichtlinie"
+
+#: src/pages/components/About.tsx:50
+msgctxt "options:about"
+msgid "Report issues"
+msgstr "Fehler melden"
+
+#: src/pages/components/About.tsx:17
+msgctxt "options:about"
+msgid "Version"
+msgstr "Version"
+
+#: src/pages/components/FeatureOptions.tsx:43
+msgctxt "options:features"
+msgid "Auto-reveal sensitive content"
+msgstr "Sensiblen Inhalt automatisch anzeigen"
+
+#: src/pages/components/FeatureOptions.tsx:61
+msgctxt "options:features"
+msgid "Download the thumbnail when the media is video."
+msgstr "Das Vorschaubild herunterladen, wenn das Medium ein Video ist."
+
+#: src/pages/components/FeatureOptions.tsx:60
+msgctxt "options:features"
+msgid "Download video thumbnail"
+msgstr "Video-Vorschaubild herunterladen"
+
+#: src/pages/components/FeatureOptions.tsx:53
+msgctxt "options:features"
+msgid "Keyboard shortcut"
+msgstr "Tastenkürzel"
+
+#: src/pages/components/FeatureOptions.tsx:20
+msgctxt "options:features"
+msgid "Use keyboard shortcut to trigger download."
+msgstr "Tastenkürzel zum Auslösen des Downloads verwenden."
+
+#: src/pages/components/FeatureOptions.tsx:44
+msgctxt "options:features"
+msgid ""
+"When the tweet was flagged as sensitive content, this feature can show the "
+"blurred content automatically."
+msgstr ""
+"Wenn ein Tweet als sensibel markiert ist, kann diese Funktion den "
+"ausgeblendeten Inhalt automatisch anzeigen."
+
+#: src/pages/components/GeneralOptions.tsx:349
+msgctxt "options:general"
+msgid "Ask where to save files."
+msgstr "Fragen, wo Dateien gespeichert werden sollen."
+
+#: src/pages/components/GeneralOptions.tsx:399
+msgctxt "options:general"
+msgid "Create sub-directory"
+msgstr "Unterordner erstellen"
+
+#: src/pages/components/GeneralOptions.tsx:401
+msgctxt "options:general"
+msgid ""
+"Create sub-directory under the default download directory. Sub-directory "
+"can be separated with \"/\"."
+msgstr ""
+"Unterordner im Standard-Downloadverzeichnis erstellen. Unterordner können "
+"mit '/' getrennt werden."
+
+#: src/pages/components/GeneralOptions.tsx:366
+msgctxt "options:general"
+msgid "Filename pattern"
+msgstr "Dateinamensmuster"
+
+#: src/pages/components/GeneralOptions.tsx:441
+msgctxt "options:general"
+msgid "Group Files"
+msgstr "Dateien gruppieren"
+
+#: src/pages/components/GeneralOptions.tsx:442
+msgctxt "options:general"
+msgid "Group files by the selected attribute."
+msgstr "Dateien nach dem ausgewählten Attribut gruppieren."
+
+#: src/pages/hooks/useFilenameSettingsForm.ts:261
+msgctxt "options:general"
+msgid "Invalid directory name. Cannot contain <>:\"\\|?*"
+msgstr "Ungültiger Ordnername. Darf nicht <>:\"\\|?* enthalten"
+
+#: src/pages/hooks/useFilenameSettingsForm.ts:304
+msgctxt "options:general"
+msgid "Invalid pattern. The pattern must include `Tweet ID` + `Serial` or `Hash`."
+msgstr ""
+"Ungültiges Muster. Das Muster muss `Tweet ID` + `Serial` oder `Hash` "
+"enthalten."
+
+#: src/pages/components/GeneralOptions.tsx:350
+msgctxt "options:general"
+msgid ""
+"Show the file chooser or not when download is triggered. Recommend to "
+"disable this option."
+msgstr ""
+"Beim Auslösen des Downloads den Dateiauswahl-Dialog anzeigen oder nicht. Es "
+"wird empfohlen, diese Option zu deaktivieren."
+
+#: src/pages/components/GeneralOptions.tsx:367
+msgctxt "options:general"
+msgid "You can choose what info to be included in the filename."
+msgstr ""
+"Sie können auswählen, welche Informationen im Dateinamen enthalten sein "
+"sollen."
+
+#: src/pages/components/GeneralOptions.tsx:528
+msgctxt "options:general:button"
+msgid "Reset"
+msgstr "Zurücksetzen"
+
+#: src/pages/components/GeneralOptions.tsx:536
+msgctxt "options:general:button"
+msgid "Save"
+msgstr "Speichern"
+
+#: src/pages/components/GeneralOptions.tsx:454
+#: src/pages/components/GeneralOptions.tsx:72
+msgctxt "options:general:filenameToken"
+msgid "Account"
+msgstr "Konto"
+
+#: src/pages/components/GeneralOptions.tsx:457
+#: src/pages/components/GeneralOptions.tsx:78
+msgctxt "options:general:filenameToken"
+msgid "Account ID"
+msgstr "Konto-ID"
+
+#: src/pages/components/GeneralOptions.tsx:102
+msgctxt "options:general:filenameToken"
+msgid "Download Date"
+msgstr "Download-Datum"
+
+#: src/pages/components/GeneralOptions.tsx:150
+msgctxt "options:general:filenameToken"
+msgid "Download Date (UTC)"
+msgstr "Download-Datum (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:108
+msgctxt "options:general:filenameToken"
+msgid "Download Datetime"
+msgstr "Download-Datum/Uhrzeit"
+
+#: src/pages/components/GeneralOptions.tsx:156
+msgctxt "options:general:filenameToken"
+msgid "Download Datetime (UTC)"
+msgstr "Download-Datum/Uhrzeit (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:120
+msgctxt "options:general:filenameToken"
+msgid "Download Timestamp"
+msgstr "Download-Zeitstempel"
+
+#: src/pages/components/GeneralOptions.tsx:114
+msgctxt "options:general:filenameToken"
+msgid "Download_Datetime"
+msgstr "Download_DatumZeit"
+
+#: src/pages/components/GeneralOptions.tsx:165
+msgctxt "options:general:filenameToken"
+msgid "Download_Datetime (UTC)"
+msgstr "Download_DatumZeit (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:90
+msgctxt "options:general:filenameToken"
+msgid "Hash"
+msgstr "Hash"
+
+#: src/pages/components/GeneralOptions.tsx:96
+msgctxt "options:general:filenameToken"
+msgid "Serial"
+msgstr "Seriennummer"
+
+#: src/pages/components/GeneralOptions.tsx:126
+msgctxt "options:general:filenameToken"
+msgid "Tweet Date"
+msgstr "Tweet-Datum"
+
+#: src/pages/components/GeneralOptions.tsx:174
+msgctxt "options:general:filenameToken"
+msgid "Tweet Date (UTC)"
+msgstr "Tweet-Datum (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:132
+msgctxt "options:general:filenameToken"
+msgid "Tweet Datetime"
+msgstr "Tweet-Datum/Uhrzeit"
+
+#: src/pages/components/GeneralOptions.tsx:180
+msgctxt "options:general:filenameToken"
+msgid "Tweet Datetime (UTC)"
+msgstr "Tweet-Datum/Uhrzeit (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:84
+msgctxt "options:general:filenameToken"
+msgid "Tweet ID"
+msgstr "Tweet-ID"
+
+#: src/pages/components/GeneralOptions.tsx:144
+msgctxt "options:general:filenameToken"
+msgid "Tweet Timestamp"
+msgstr "Tweet-Zeitstempel"
+
+#: src/pages/components/GeneralOptions.tsx:138
+msgctxt "options:general:filenameToken"
+msgid "Tweet_Datetime"
+msgstr "Tweet_DatumZeit"
+
+#: src/pages/components/GeneralOptions.tsx:189
+msgctxt "options:general:filenameToken"
+msgid "Tweet_Datetime (UTC)"
+msgstr "Tweet_DatumZeit (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:213
+msgctxt "options:general:filenameTokenGroup"
+msgid "Download time"
+msgstr "Download-Zeit"
+
+#: src/pages/components/GeneralOptions.tsx:205
+msgctxt "options:general:filenameTokenGroup"
+msgid "Tweet info"
+msgstr "Tweet-Infos"
+
+#: src/pages/components/GeneralOptions.tsx:209
+msgctxt "options:general:filenameTokenGroup"
+msgid "Tweet time"
+msgstr "Tweet-Zeit"
+
+#: src/pages/components/History.tsx:528
+msgctxt "options:history"
+msgid "Are you sure you want to import this history file?"
+msgstr "Sind Sie sicher, dass Sie diese Verlaufsdatei importieren möchten?"
+
+#: src/pages/components/History.tsx:510
+msgctxt "options:history"
+msgid ""
+"Cannot access the selected file. Please grant permission to read the file "
+"and try again."
+msgstr ""
+"Auf die ausgewählte Datei kann nicht zugegriffen werden. Bitte erteilen Sie "
+"Lesezugriff und versuchen Sie es erneut."
+
+#: src/pages/components/History.tsx:342
+#: src/pages/components/History.tsx:347
+msgctxt "options:history"
+msgid "Export"
+msgstr "Exportieren"
+
+#: src/pages/components/History.tsx:654
+msgctxt "options:history"
+msgid "Failed to export file."
+msgstr "Export der Datei fehlgeschlagen."
+
+#: src/pages/components/History.tsx:541
+msgctxt "options:history"
+msgid "Failed to import file."
+msgstr "Import der Datei fehlgeschlagen."
+
+#: src/pages/components/History.tsx:333
+#: src/pages/components/History.tsx:339
+msgctxt "options:history"
+msgid "Import"
+msgstr "Importieren"
+
+#: src/pages/components/History.tsx:538
+msgctxt "options:history"
+msgid "Invalid format."
+msgstr "Ungültiges Format."
+
+#: src/pages/components/History.tsx:292
+msgctxt "options:history"
+msgid "Next page"
+msgstr "Nächste Seite"
+
+#: src/pages/components/History.tsx:276
+msgctxt "options:history"
+msgid "Previous page"
+msgstr "Vorherige Seite"
+
+#: src/pages/components/History.tsx:314
+msgctxt "options:history"
+msgid "Refresh"
+msgstr "Aktualisieren"
+
+#: src/pages/components/History.tsx:546
+msgctxt "options:history"
+msgid "The history file has been imported successfully."
+msgstr "Die Verlaufsdatei wurde erfolgreich importiert."
+
+#: src/pages/components/History.tsx:395
+msgctxt "options:history:input:placeholder"
+msgid "Username"
+msgstr "Benutzername"
+
+#: src/pages/components/History.tsx:134
+msgctxt "options:history:mediaType"
+msgid "Image"
+msgstr "Bild"
+
+#: src/pages/components/History.tsx:140
+#: src/pages/components/History.tsx:143
+msgctxt "options:history:mediaType"
+msgid "Mixed"
+msgstr "Gemischt"
+
+#: src/pages/components/History.tsx:137
+msgctxt "options:history:mediaType"
+msgid "Video"
+msgstr "Video"
+
+#: src/pages/components/History.tsx:410
+msgctxt "options:history:mediaType:option"
+msgid "All"
+msgstr "Alle"
+
+#: src/pages/components/History.tsx:413
+msgctxt "options:history:mediaType:option"
+msgid "Image"
+msgstr "Bild"
+
+#: src/pages/components/History.tsx:419
+msgctxt "options:history:mediaType:option"
+msgid "Mixed"
+msgstr "Gemischt"
+
+#: src/pages/components/History.tsx:416
+msgctxt "options:history:mediaType:option"
+msgid "Video"
+msgstr "Video"
+
+#: src/pages/components/History.tsx:402
+msgctxt "options:history:select"
+msgid "Select media type"
+msgstr "Medientyp auswählen"
+
+#: src/pages/components/History.tsx:203
+msgctxt "options:history:table:head"
+msgid "actions"
+msgstr "Aktionen"
+
+#: src/pages/components/History.tsx:202
+msgctxt "options:history:table:head"
+msgid "download time"
+msgstr "Download-Zeit"
+
+#: src/pages/components/History.tsx:201
+msgctxt "options:history:table:head"
+msgid "post time"
+msgstr "Veröffentlichungszeit"
+
+#: src/pages/components/History.tsx:200
+msgctxt "options:history:table:head"
+msgid "type"
+msgstr "Typ"
+
+#: src/pages/components/History.tsx:199
+msgctxt "options:history:table:head"
+msgid "user"
+msgstr "Benutzer"
+
+#: src/pages/app/Options.tsx:113
+#: src/pages/components/SideMenu.tsx:72
+msgctxt "options:sideMenu"
+msgid "About"
+msgstr "Info"
+
+#: src/pages/app/Options.tsx:97
+#: src/pages/components/SideMenu.tsx:60
+msgctxt "options:sideMenu"
+msgid "Features"
+msgstr "Funktionen"
+
+#: src/pages/app/Options.tsx:89
+#: src/pages/app/Popup.tsx:28
+#: src/pages/components/SideMenu.tsx:54
+msgctxt "options:sideMenu"
+msgid "General"
+msgstr "Allgemein"
+
+#: src/pages/app/Options.tsx:102
+#: src/pages/app/Popup.tsx:44
+#: src/pages/components/SideMenu.tsx:66
+msgctxt "options:sideMenu"
+msgid "History"
+msgstr "Verlauf"
+
+#: src/pages/components/PopupFeatureBlock.tsx:40
+msgctxt "popup"
+msgid "Auto-Reveal NSFW"
+msgstr "NSFW autom. anzeigen"
+
+#: src/pages/components/PopupFeatureBlock.tsx:45
+msgctxt "popup"
+msgid "Video thumbnail"
+msgstr "Video-Vorschaubild"

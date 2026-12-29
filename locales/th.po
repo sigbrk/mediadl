@@ -1,0 +1,499 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: mediadl (4.5.15)\n"
+"POT-Creation-Date: 2026-12-29 08:35+0100\n"
+"PO-Revision-Date: 2026-03-07 00:00+0000\n"
+"Last-Translator: Media Harvest Translators <>\n"
+"Language-Team: Thai\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.5\n"
+
+msgctxt "app"
+msgid "appDesc"
+msgstr "ดาวน์โหลดวิดีโอและรูปภาพจาก Twitter หรือ TweetDeck ด้วยคลิกเดียว"
+
+msgctxt "app"
+msgid "appName"
+msgstr "MediaDL"
+
+#: src/helpers/notificationConfig.ts:123
+msgctxt "notification:download"
+msgid "API Rate limit exceeded."
+msgstr "เกินขีดจำกัดอัตราการเรียกใช้ API แล้ว"
+
+#: src/helpers/notificationConfig.ts:70
+msgctxt "notification:download"
+msgid "Download failed"
+msgstr "ดาวน์โหลดไม่สำเร็จ"
+
+#: src/helpers/notificationConfig.ts:63
+msgctxt "notification:download"
+msgid "Media in {{account}}({{tweet-id}}) download failed."
+msgstr "ดาวน์โหลดสื่อจาก {{account}}({{tweet-id}}) ไม่สำเร็จ"
+
+#: src/helpers/notificationConfig.ts:122
+msgctxt "notification:download"
+msgid "Too many requests"
+msgstr "คำขอมากเกินไป"
+
+#: src/helpers/notificationConfig.ts:184
+msgctxt "notification:parseTweetInfo"
+msgid "Failed to parse tweet information"
+msgstr "ไม่สามารถแยกวิเคราะห์ข้อมูลทวีตได้"
+
+#: src/helpers/notificationConfig.ts:188
+msgctxt "notification:parseTweetInfo"
+msgid "Failed to parse tweet information. Please report bug to developer."
+msgstr "ไม่สามารถแยกวิเคราะห์ข้อมูลทวีตได้ กรุณาแจ้งบั๊กให้นักพัฒนาทราบ"
+
+#: src/helpers/notificationButton.ts:19
+msgctxt "notification:tweet:button"
+msgid "Retry"
+msgstr "ลองใหม่"
+
+#: src/helpers/notificationButton.ts:11
+msgctxt "notification:tweet:button"
+msgid "View"
+msgstr "ดูทวีต"
+
+#: src/helpers/notificationConfig.ts:158
+msgctxt "notification:tweetFetch"
+msgid "Forbidden"
+msgstr "ถูกปฏิเสธการเข้าถึง"
+
+#: src/helpers/notificationConfig.ts:146
+msgctxt "notification:tweetFetch"
+msgid "Please check your login session and your permission."
+msgstr "กรุณาตรวจสอบเซสชันการเข้าสู่ระบบและสิทธิ์ของคุณ"
+
+#: src/helpers/notificationConfig.ts:174
+msgctxt "notification:tweetFetch"
+msgid "Please contact with developer."
+msgstr "กรุณาติดต่อนักพัฒนา"
+
+#: src/helpers/notificationConfig.ts:133
+msgctxt "notification:tweetFetch"
+msgid "Reopen the post on X and try again."
+msgstr ""
+
+#: src/helpers/notificationConfig.ts:132
+msgctxt "notification:tweetFetch"
+msgid "The tweet cannot be found"
+msgstr "ไม่พบทวีตนี้"
+
+#: src/helpers/notificationConfig.ts:145
+msgctxt "notification:tweetFetch"
+msgid "Unauthorized"
+msgstr "ไม่ได้รับอนุญาต"
+
+#: src/helpers/notificationConfig.ts:171
+msgctxt "notification:tweetFetch"
+msgid "Unknown Error ({{code}})"
+msgstr "ข้อผิดพลาดที่ไม่ทราบสาเหตุ ({{code}})"
+
+#: src/helpers/notificationConfig.ts:159
+msgctxt "notification:tweetFetch"
+msgid "Your login session might be expired, please refresh the session."
+msgstr "เซสชันการเข้าสู่ระบบอาจหมดอายุ กรุณาเข้าสู่ระบบใหม่"
+
+#: src/pages/components/About.tsx:91
+msgctxt "options:about"
+msgid "Clean Cache"
+msgstr "ล้างแคช"
+
+#: src/pages/components/About.tsx:46
+msgctxt "options:about"
+msgid "Privacy policy"
+msgstr "นโยบายความเป็นส่วนตัว"
+
+#: src/pages/components/About.tsx:50
+msgctxt "options:about"
+msgid "Report issues"
+msgstr "รายงานปัญหา"
+
+#: src/pages/components/About.tsx:17
+msgctxt "options:about"
+msgid "Version"
+msgstr "เวอร์ชัน"
+
+#: src/pages/components/FeatureOptions.tsx:43
+msgctxt "options:features"
+msgid "Auto-reveal sensitive content"
+msgstr "แสดงเนื้อหาที่ละเอียดอ่อนโดยอัตโนมัติ"
+
+#: src/pages/components/FeatureOptions.tsx:61
+msgctxt "options:features"
+msgid "Download the thumbnail when the media is video."
+msgstr "ดาวน์โหลดภาพขนาดย่อเมื่อสื่อเป็นวิดีโอ"
+
+#: src/pages/components/FeatureOptions.tsx:60
+msgctxt "options:features"
+msgid "Download video thumbnail"
+msgstr "ดาวน์โหลดภาพขนาดย่อของวิดีโอ"
+
+#: src/pages/components/FeatureOptions.tsx:53
+msgctxt "options:features"
+msgid "Keyboard shortcut"
+msgstr "แป้นพิมพ์ลัด"
+
+#: src/pages/components/FeatureOptions.tsx:20
+msgctxt "options:features"
+msgid "Use keyboard shortcut to trigger download."
+msgstr "ใช้แป้นพิมพ์ลัดเพื่อเริ่มดาวน์โหลด"
+
+#: src/pages/components/FeatureOptions.tsx:44
+msgctxt "options:features"
+msgid ""
+"When the tweet was flagged as sensitive content, this feature can show the "
+"blurred content automatically."
+msgstr ""
+"เมื่อทวีตถูกตั้งค่าเป็นเนื้อหาละเอียดอ่อน "
+"ฟีเจอร์นี้จะแสดงเนื้อหาที่ซ่อนอยู่โดยอัตโนมัติ"
+
+#: src/pages/components/GeneralOptions.tsx:349
+msgctxt "options:general"
+msgid "Ask where to save files."
+msgstr "ถามตำแหน่งบันทึกไฟล์"
+
+#: src/pages/components/GeneralOptions.tsx:399
+msgctxt "options:general"
+msgid "Create sub-directory"
+msgstr "สร้างโฟลเดอร์ย่อย"
+
+#: src/pages/components/GeneralOptions.tsx:401
+msgctxt "options:general"
+msgid ""
+"Create sub-directory under the default download directory. Sub-directory "
+"can be separated with \"/\"."
+msgstr "สร้างโฟลเดอร์ย่อยภายใต้โฟลเดอร์ดาวน์โหลดเริ่มต้น คั่นด้วย \"/\""
+
+#: src/pages/components/GeneralOptions.tsx:366
+msgctxt "options:general"
+msgid "Filename pattern"
+msgstr "รูปแบบชื่อไฟล์"
+
+#: src/pages/components/GeneralOptions.tsx:441
+msgctxt "options:general"
+msgid "Group Files"
+msgstr "จัดกลุ่มไฟล์"
+
+#: src/pages/components/GeneralOptions.tsx:442
+msgctxt "options:general"
+msgid "Group files by the selected attribute."
+msgstr "จัดกลุ่มไฟล์ตามแอตทริบิวต์ที่เลือก"
+
+#: src/pages/hooks/useFilenameSettingsForm.ts:261
+msgctxt "options:general"
+msgid "Invalid directory name. Cannot contain <>:\"\\|?*"
+msgstr "ชื่อโฟลเดอร์ไม่ถูกต้อง ห้ามใช้อักขระ <>:\"\\|?*"
+
+#: src/pages/hooks/useFilenameSettingsForm.ts:304
+msgctxt "options:general"
+msgid "Invalid pattern. The pattern must include `Tweet ID` + `Serial` or `Hash`."
+msgstr "รูปแบบไม่ถูกต้อง ต้องมี `Tweet ID` + `Serial` หรือ `Hash`"
+
+#: src/pages/components/GeneralOptions.tsx:350
+msgctxt "options:general"
+msgid ""
+"Show the file chooser or not when download is triggered. Recommend to "
+"disable this option."
+msgstr ""
+"แสดงหน้าต่างเลือกตำแหน่งบันทึกหรือไม่เมื่อเริ่มดาวน์โหลด\n"
+"แนะนำ: ปิดใช้งาน"
+
+#: src/pages/components/GeneralOptions.tsx:367
+msgctxt "options:general"
+msgid "You can choose what info to be included in the filename."
+msgstr "เลือกข้อมูลที่จะรวมในชื่อไฟล์"
+
+#: src/pages/components/GeneralOptions.tsx:528
+msgctxt "options:general:button"
+msgid "Reset"
+msgstr "รีเซ็ต"
+
+#: src/pages/components/GeneralOptions.tsx:536
+msgctxt "options:general:button"
+msgid "Save"
+msgstr "บันทึก"
+
+#: src/pages/components/GeneralOptions.tsx:454
+#: src/pages/components/GeneralOptions.tsx:72
+msgctxt "options:general:filenameToken"
+msgid "Account"
+msgstr "บัญชี"
+
+#: src/pages/components/GeneralOptions.tsx:457
+#: src/pages/components/GeneralOptions.tsx:78
+msgctxt "options:general:filenameToken"
+msgid "Account ID"
+msgstr "รหัสบัญชี"
+
+#: src/pages/components/GeneralOptions.tsx:102
+msgctxt "options:general:filenameToken"
+msgid "Download Date"
+msgstr "วันที่ดาวน์โหลด"
+
+#: src/pages/components/GeneralOptions.tsx:150
+msgctxt "options:general:filenameToken"
+msgid "Download Date (UTC)"
+msgstr "วันที่ดาวน์โหลด (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:108
+msgctxt "options:general:filenameToken"
+msgid "Download Datetime"
+msgstr "วันเวลาดาวน์โหลด"
+
+#: src/pages/components/GeneralOptions.tsx:156
+msgctxt "options:general:filenameToken"
+msgid "Download Datetime (UTC)"
+msgstr "วันเวลาดาวน์โหลด (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:120
+msgctxt "options:general:filenameToken"
+msgid "Download Timestamp"
+msgstr "Timestamp ดาวน์โหลด"
+
+#: src/pages/components/GeneralOptions.tsx:114
+msgctxt "options:general:filenameToken"
+msgid "Download_Datetime"
+msgstr "วันเวลา_ดาวน์โหลด"
+
+#: src/pages/components/GeneralOptions.tsx:165
+msgctxt "options:general:filenameToken"
+msgid "Download_Datetime (UTC)"
+msgstr "วันเวลา_ดาวน์โหลด (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:90
+msgctxt "options:general:filenameToken"
+msgid "Hash"
+msgstr "แฮช"
+
+#: src/pages/components/GeneralOptions.tsx:96
+msgctxt "options:general:filenameToken"
+msgid "Serial"
+msgstr "ลำดับ"
+
+#: src/pages/components/GeneralOptions.tsx:126
+msgctxt "options:general:filenameToken"
+msgid "Tweet Date"
+msgstr "วันที่ทวีต"
+
+#: src/pages/components/GeneralOptions.tsx:174
+msgctxt "options:general:filenameToken"
+msgid "Tweet Date (UTC)"
+msgstr "วันที่ทวีต (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:132
+msgctxt "options:general:filenameToken"
+msgid "Tweet Datetime"
+msgstr "วันเวลาทวีต"
+
+#: src/pages/components/GeneralOptions.tsx:180
+msgctxt "options:general:filenameToken"
+msgid "Tweet Datetime (UTC)"
+msgstr "วันเวลาทวีต (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:84
+msgctxt "options:general:filenameToken"
+msgid "Tweet ID"
+msgstr "Tweet ID"
+
+#: src/pages/components/GeneralOptions.tsx:144
+msgctxt "options:general:filenameToken"
+msgid "Tweet Timestamp"
+msgstr "Timestamp ทวีต"
+
+#: src/pages/components/GeneralOptions.tsx:138
+msgctxt "options:general:filenameToken"
+msgid "Tweet_Datetime"
+msgstr "วันเวลา_ทวีต"
+
+#: src/pages/components/GeneralOptions.tsx:189
+msgctxt "options:general:filenameToken"
+msgid "Tweet_Datetime (UTC)"
+msgstr "วันเวลา_ทวีต (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:213
+msgctxt "options:general:filenameTokenGroup"
+msgid "Download time"
+msgstr "เวลาดาวน์โหลด"
+
+#: src/pages/components/GeneralOptions.tsx:205
+msgctxt "options:general:filenameTokenGroup"
+msgid "Tweet info"
+msgstr "ข้อมูลทวีต"
+
+#: src/pages/components/GeneralOptions.tsx:209
+msgctxt "options:general:filenameTokenGroup"
+msgid "Tweet time"
+msgstr "เวลาทวีต"
+
+#: src/pages/components/History.tsx:528
+msgctxt "options:history"
+msgid "Are you sure you want to import this history file?"
+msgstr "ต้องการนำเข้าไฟล์ประวัตินี้หรือไม่?"
+
+#: src/pages/components/History.tsx:510
+msgctxt "options:history"
+msgid ""
+"Cannot access the selected file. Please grant permission to read the file "
+"and try again."
+msgstr "ไม่สามารถเข้าถึงไฟล์ที่เลือกได้ กรุณาอนุญาตการอ่านไฟล์แล้วลองอีกครั้ง"
+
+#: src/pages/components/History.tsx:342
+#: src/pages/components/History.tsx:347
+msgctxt "options:history"
+msgid "Export"
+msgstr "ส่งออก"
+
+#: src/pages/components/History.tsx:654
+msgctxt "options:history"
+msgid "Failed to export file."
+msgstr "ส่งออกไฟล์ไม่สำเร็จ"
+
+#: src/pages/components/History.tsx:541
+msgctxt "options:history"
+msgid "Failed to import file."
+msgstr "นำเข้าไฟล์ไม่สำเร็จ"
+
+#: src/pages/components/History.tsx:333
+#: src/pages/components/History.tsx:339
+msgctxt "options:history"
+msgid "Import"
+msgstr "นำเข้า"
+
+#: src/pages/components/History.tsx:538
+msgctxt "options:history"
+msgid "Invalid format."
+msgstr "รูปแบบไม่ถูกต้อง"
+
+#: src/pages/components/History.tsx:292
+msgctxt "options:history"
+msgid "Next page"
+msgstr "หน้าถัดไป"
+
+#: src/pages/components/History.tsx:276
+msgctxt "options:history"
+msgid "Previous page"
+msgstr "หน้าก่อนหน้า"
+
+#: src/pages/components/History.tsx:314
+msgctxt "options:history"
+msgid "Refresh"
+msgstr "รีเฟรช"
+
+#: src/pages/components/History.tsx:546
+msgctxt "options:history"
+msgid "The history file has been imported successfully."
+msgstr "นำเข้าไฟล์ประวัติสำเร็จแล้ว"
+
+#: src/pages/components/History.tsx:395
+msgctxt "options:history:input:placeholder"
+msgid "Username"
+msgstr "ชื่อผู้ใช้"
+
+#: src/pages/components/History.tsx:134
+msgctxt "options:history:mediaType"
+msgid "Image"
+msgstr "รูปภาพ"
+
+#: src/pages/components/History.tsx:140
+#: src/pages/components/History.tsx:143
+msgctxt "options:history:mediaType"
+msgid "Mixed"
+msgstr "รูปภาพ + วิดีโอ"
+
+#: src/pages/components/History.tsx:137
+msgctxt "options:history:mediaType"
+msgid "Video"
+msgstr "วิดีโอ"
+
+#: src/pages/components/History.tsx:410
+msgctxt "options:history:mediaType:option"
+msgid "All"
+msgstr "ทั้งหมด"
+
+#: src/pages/components/History.tsx:413
+msgctxt "options:history:mediaType:option"
+msgid "Image"
+msgstr "รูปภาพ"
+
+#: src/pages/components/History.tsx:419
+msgctxt "options:history:mediaType:option"
+msgid "Mixed"
+msgstr "รูปภาพ + วิดีโอ"
+
+#: src/pages/components/History.tsx:416
+msgctxt "options:history:mediaType:option"
+msgid "Video"
+msgstr "วิดีโอ"
+
+#: src/pages/components/History.tsx:402
+msgctxt "options:history:select"
+msgid "Select media type"
+msgstr "เลือกประเภทสื่อ"
+
+#: src/pages/components/History.tsx:203
+msgctxt "options:history:table:head"
+msgid "actions"
+msgstr "การกระทำ"
+
+#: src/pages/components/History.tsx:202
+msgctxt "options:history:table:head"
+msgid "download time"
+msgstr "เวลาดาวน์โหลด"
+
+#: src/pages/components/History.tsx:201
+msgctxt "options:history:table:head"
+msgid "post time"
+msgstr "เวลาโพสต์"
+
+#: src/pages/components/History.tsx:200
+msgctxt "options:history:table:head"
+msgid "type"
+msgstr "ประเภท"
+
+#: src/pages/components/History.tsx:199
+msgctxt "options:history:table:head"
+msgid "user"
+msgstr "ผู้ใช้"
+
+#: src/pages/app/Options.tsx:113
+#: src/pages/components/SideMenu.tsx:72
+msgctxt "options:sideMenu"
+msgid "About"
+msgstr "เกี่ยวกับ"
+
+#: src/pages/app/Options.tsx:97
+#: src/pages/components/SideMenu.tsx:60
+msgctxt "options:sideMenu"
+msgid "Features"
+msgstr "ฟีเจอร์"
+
+#: src/pages/app/Options.tsx:89
+#: src/pages/app/Popup.tsx:28
+#: src/pages/components/SideMenu.tsx:54
+msgctxt "options:sideMenu"
+msgid "General"
+msgstr "ทั่วไป"
+
+#: src/pages/app/Options.tsx:102
+#: src/pages/app/Popup.tsx:44
+#: src/pages/components/SideMenu.tsx:66
+msgctxt "options:sideMenu"
+msgid "History"
+msgstr "ประวัติการดาวน์โหลด"
+
+#: src/pages/components/PopupFeatureBlock.tsx:40
+msgctxt "popup"
+msgid "Auto-Reveal NSFW"
+msgstr "แสดง 18+ ออโต้"
+
+#: src/pages/components/PopupFeatureBlock.tsx:45
+msgctxt "popup"
+msgid "Video thumbnail"
+msgstr "ภาพขนาดย่อวิดีโอ"

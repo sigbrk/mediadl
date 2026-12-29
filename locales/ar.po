@@ -1,0 +1,504 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: mediadl (4.5.15)\n"
+"POT-Creation-Date: 2026-12-29 08:35+0100\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.5\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+msgctxt "app"
+msgid "appDesc"
+msgstr "نزّل الفيديوهات والصور من تويتر أو TweetDeck بنقرة واحدة فقط."
+
+msgctxt "app"
+msgid "appName"
+msgstr "MediaDL"
+
+#: src/helpers/notificationConfig.ts:123
+msgctxt "notification:download"
+msgid "API Rate limit exceeded."
+msgstr "تم تجاوز حد معدل طلبات API."
+
+#: src/helpers/notificationConfig.ts:70
+msgctxt "notification:download"
+msgid "Download failed"
+msgstr "فشل التنزيل"
+
+#: src/helpers/notificationConfig.ts:63
+msgctxt "notification:download"
+msgid "Media in {{account}}({{tweet-id}}) download failed."
+msgstr "فشل تنزيل الوسائط في {{account}}({{tweet-id}})."
+
+#: src/helpers/notificationConfig.ts:122
+msgctxt "notification:download"
+msgid "Too many requests"
+msgstr "طلبات كثيرة جدًا"
+
+#: src/helpers/notificationConfig.ts:184
+msgctxt "notification:parseTweetInfo"
+msgid "Failed to parse tweet information"
+msgstr "فشل تحليل معلومات التغريدة"
+
+#: src/helpers/notificationConfig.ts:188
+msgctxt "notification:parseTweetInfo"
+msgid "Failed to parse tweet information. Please report bug to developer."
+msgstr "فشل تحليل معلومات التغريدة. يرجى إبلاغ المطوّر بالخطأ."
+
+#: src/helpers/notificationButton.ts:19
+msgctxt "notification:tweet:button"
+msgid "Retry"
+msgstr "إعادة المحاولة"
+
+#: src/helpers/notificationButton.ts:11
+msgctxt "notification:tweet:button"
+msgid "View"
+msgstr "عرض"
+
+#: src/helpers/notificationConfig.ts:158
+msgctxt "notification:tweetFetch"
+msgid "Forbidden"
+msgstr "ممنوع"
+
+#: src/helpers/notificationConfig.ts:146
+msgctxt "notification:tweetFetch"
+msgid "Please check your login session and your permission."
+msgstr "يرجى التحقق من جلسة تسجيل الدخول وصلاحياتك."
+
+#: src/helpers/notificationConfig.ts:174
+msgctxt "notification:tweetFetch"
+msgid "Please contact with developer."
+msgstr "يرجى التواصل مع المطوّر."
+
+#: src/helpers/notificationConfig.ts:133
+msgctxt "notification:tweetFetch"
+msgid "Reopen the post on X and try again."
+msgstr ""
+
+#: src/helpers/notificationConfig.ts:132
+msgctxt "notification:tweetFetch"
+msgid "The tweet cannot be found"
+msgstr "تعذّر العثور على التغريدة"
+
+#: src/helpers/notificationConfig.ts:145
+msgctxt "notification:tweetFetch"
+msgid "Unauthorized"
+msgstr "غير مصرّح"
+
+#: src/helpers/notificationConfig.ts:171
+msgctxt "notification:tweetFetch"
+msgid "Unknown Error ({{code}})"
+msgstr "خطأ غير معروف ({{code}})"
+
+#: src/helpers/notificationConfig.ts:159
+msgctxt "notification:tweetFetch"
+msgid "Your login session might be expired, please refresh the session."
+msgstr "ربما انتهت صلاحية جلسة تسجيل الدخول، يرجى تحديث الجلسة."
+
+#: src/pages/components/About.tsx:91
+msgctxt "options:about"
+msgid "Clean Cache"
+msgstr "مسح ذاكرة التخزين المؤقت"
+
+#: src/pages/components/About.tsx:46
+msgctxt "options:about"
+msgid "Privacy policy"
+msgstr "سياسة الخصوصية"
+
+#: src/pages/components/About.tsx:50
+msgctxt "options:about"
+msgid "Report issues"
+msgstr "الإبلاغ عن مشكلة"
+
+#: src/pages/components/About.tsx:17
+msgctxt "options:about"
+msgid "Version"
+msgstr "الإصدار"
+
+#: src/pages/components/FeatureOptions.tsx:43
+msgctxt "options:features"
+msgid "Auto-reveal sensitive content"
+msgstr "إظهار المحتوى الحساس تلقائيًا"
+
+#: src/pages/components/FeatureOptions.tsx:61
+msgctxt "options:features"
+msgid "Download the thumbnail when the media is video."
+msgstr "تنزيل الصورة المصغرة عندما تكون الوسائط فيديو."
+
+#: src/pages/components/FeatureOptions.tsx:60
+msgctxt "options:features"
+msgid "Download video thumbnail"
+msgstr "تنزيل الصورة المصغرة للفيديو"
+
+#: src/pages/components/FeatureOptions.tsx:53
+msgctxt "options:features"
+msgid "Keyboard shortcut"
+msgstr "اختصار لوحة المفاتيح"
+
+#: src/pages/components/FeatureOptions.tsx:20
+msgctxt "options:features"
+msgid "Use keyboard shortcut to trigger download."
+msgstr "استخدم اختصار لوحة المفاتيح لبدء التنزيل."
+
+#: src/pages/components/FeatureOptions.tsx:44
+msgctxt "options:features"
+msgid ""
+"When the tweet was flagged as sensitive content, this feature can show the "
+"blurred content automatically."
+msgstr ""
+"عندما تُصنَّف التغريدة كمحتوى حساس، تعرض هذه الميزة المحتوى المموّه "
+"تلقائيًا."
+
+#: src/pages/components/GeneralOptions.tsx:349
+msgctxt "options:general"
+msgid "Ask where to save files."
+msgstr "السؤال عن مكان حفظ الملفات."
+
+#: src/pages/components/GeneralOptions.tsx:399
+msgctxt "options:general"
+msgid "Create sub-directory"
+msgstr "إنشاء مجلد فرعي"
+
+#: src/pages/components/GeneralOptions.tsx:401
+msgctxt "options:general"
+msgid ""
+"Create sub-directory under the default download directory. Sub-directory "
+"can be separated with \"/\"."
+msgstr ""
+"إنشاء مجلد فرعي داخل مجلد التنزيل الافتراضي. يمكن فصل المجلدات الفرعية "
+"بالرمز \"/\"."
+
+#: src/pages/components/GeneralOptions.tsx:366
+msgctxt "options:general"
+msgid "Filename pattern"
+msgstr "نمط اسم الملف"
+
+#: src/pages/components/GeneralOptions.tsx:441
+msgctxt "options:general"
+msgid "Group Files"
+msgstr "تجميع الملفات"
+
+#: src/pages/components/GeneralOptions.tsx:442
+msgctxt "options:general"
+msgid "Group files by the selected attribute."
+msgstr "تجميع الملفات حسب الخاصية المحددة."
+
+#: src/pages/hooks/useFilenameSettingsForm.ts:261
+msgctxt "options:general"
+msgid "Invalid directory name. Cannot contain <>:\"\\|?*"
+msgstr "اسم المجلد غير صالح. لا يمكن أن يحتوي على <>:\"\\|?*"
+
+#: src/pages/hooks/useFilenameSettingsForm.ts:304
+msgctxt "options:general"
+msgid "Invalid pattern. The pattern must include `Tweet ID` + `Serial` or `Hash`."
+msgstr ""
+"نمط غير صالح. يجب أن يتضمن النمط `معرّف التغريدة` + `الرقم التسلسلي` أو "
+"`التجزئة`."
+
+#: src/pages/components/GeneralOptions.tsx:350
+msgctxt "options:general"
+msgid ""
+"Show the file chooser or not when download is triggered. Recommend to "
+"disable this option."
+msgstr ""
+"عرض نافذة اختيار الملف أو عدم عرضها عند بدء التنزيل. يُنصح بتعطيل هذا "
+"الخيار."
+
+#: src/pages/components/GeneralOptions.tsx:367
+msgctxt "options:general"
+msgid "You can choose what info to be included in the filename."
+msgstr "يمكنك اختيار المعلومات التي يتضمنها اسم الملف."
+
+#: src/pages/components/GeneralOptions.tsx:528
+msgctxt "options:general:button"
+msgid "Reset"
+msgstr "إعادة تعيين"
+
+#: src/pages/components/GeneralOptions.tsx:536
+msgctxt "options:general:button"
+msgid "Save"
+msgstr "حفظ"
+
+#: src/pages/components/GeneralOptions.tsx:454
+#: src/pages/components/GeneralOptions.tsx:72
+msgctxt "options:general:filenameToken"
+msgid "Account"
+msgstr "الحساب"
+
+#: src/pages/components/GeneralOptions.tsx:457
+#: src/pages/components/GeneralOptions.tsx:78
+msgctxt "options:general:filenameToken"
+msgid "Account ID"
+msgstr "معرّف الحساب"
+
+#: src/pages/components/GeneralOptions.tsx:102
+msgctxt "options:general:filenameToken"
+msgid "Download Date"
+msgstr "تاريخ التنزيل"
+
+#: src/pages/components/GeneralOptions.tsx:150
+msgctxt "options:general:filenameToken"
+msgid "Download Date (UTC)"
+msgstr "تاريخ التنزيل (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:108
+msgctxt "options:general:filenameToken"
+msgid "Download Datetime"
+msgstr "تاريخ ووقت التنزيل"
+
+#: src/pages/components/GeneralOptions.tsx:156
+msgctxt "options:general:filenameToken"
+msgid "Download Datetime (UTC)"
+msgstr "تاريخ ووقت التنزيل (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:120
+msgctxt "options:general:filenameToken"
+msgid "Download Timestamp"
+msgstr "الطابع الزمني للتنزيل"
+
+#: src/pages/components/GeneralOptions.tsx:114
+msgctxt "options:general:filenameToken"
+msgid "Download_Datetime"
+msgstr "تاريخ_ووقت_التنزيل"
+
+#: src/pages/components/GeneralOptions.tsx:165
+msgctxt "options:general:filenameToken"
+msgid "Download_Datetime (UTC)"
+msgstr "تاريخ_ووقت_التنزيل (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:90
+msgctxt "options:general:filenameToken"
+msgid "Hash"
+msgstr "التجزئة"
+
+#: src/pages/components/GeneralOptions.tsx:96
+msgctxt "options:general:filenameToken"
+msgid "Serial"
+msgstr "الرقم التسلسلي"
+
+#: src/pages/components/GeneralOptions.tsx:126
+msgctxt "options:general:filenameToken"
+msgid "Tweet Date"
+msgstr "تاريخ التغريدة"
+
+#: src/pages/components/GeneralOptions.tsx:174
+msgctxt "options:general:filenameToken"
+msgid "Tweet Date (UTC)"
+msgstr "تاريخ التغريدة (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:132
+msgctxt "options:general:filenameToken"
+msgid "Tweet Datetime"
+msgstr "تاريخ ووقت التغريدة"
+
+#: src/pages/components/GeneralOptions.tsx:180
+msgctxt "options:general:filenameToken"
+msgid "Tweet Datetime (UTC)"
+msgstr "تاريخ ووقت التغريدة (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:84
+msgctxt "options:general:filenameToken"
+msgid "Tweet ID"
+msgstr "معرّف التغريدة"
+
+#: src/pages/components/GeneralOptions.tsx:144
+msgctxt "options:general:filenameToken"
+msgid "Tweet Timestamp"
+msgstr "الطابع الزمني للتغريدة"
+
+#: src/pages/components/GeneralOptions.tsx:138
+msgctxt "options:general:filenameToken"
+msgid "Tweet_Datetime"
+msgstr "تاريخ_ووقت_التغريدة"
+
+#: src/pages/components/GeneralOptions.tsx:189
+msgctxt "options:general:filenameToken"
+msgid "Tweet_Datetime (UTC)"
+msgstr "تاريخ_ووقت_التغريدة (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:213
+msgctxt "options:general:filenameTokenGroup"
+msgid "Download time"
+msgstr "وقت التنزيل"
+
+#: src/pages/components/GeneralOptions.tsx:205
+msgctxt "options:general:filenameTokenGroup"
+msgid "Tweet info"
+msgstr "معلومات التغريدة"
+
+#: src/pages/components/GeneralOptions.tsx:209
+msgctxt "options:general:filenameTokenGroup"
+msgid "Tweet time"
+msgstr "وقت التغريدة"
+
+#: src/pages/components/History.tsx:528
+msgctxt "options:history"
+msgid "Are you sure you want to import this history file?"
+msgstr "هل أنت متأكد من استيراد ملف السجل هذا؟"
+
+#: src/pages/components/History.tsx:510
+msgctxt "options:history"
+msgid ""
+"Cannot access the selected file. Please grant permission to read the file "
+"and try again."
+msgstr "تعذّر الوصول إلى الملف المحدد. يرجى منح إذن قراءة الملف والمحاولة مرة أخرى."
+
+#: src/pages/components/History.tsx:342
+#: src/pages/components/History.tsx:347
+msgctxt "options:history"
+msgid "Export"
+msgstr "تصدير"
+
+#: src/pages/components/History.tsx:654
+msgctxt "options:history"
+msgid "Failed to export file."
+msgstr "فشل تصدير الملف."
+
+#: src/pages/components/History.tsx:541
+msgctxt "options:history"
+msgid "Failed to import file."
+msgstr "فشل استيراد الملف."
+
+#: src/pages/components/History.tsx:333
+#: src/pages/components/History.tsx:339
+msgctxt "options:history"
+msgid "Import"
+msgstr "استيراد"
+
+#: src/pages/components/History.tsx:538
+msgctxt "options:history"
+msgid "Invalid format."
+msgstr "تنسيق غير صالح."
+
+#: src/pages/components/History.tsx:292
+msgctxt "options:history"
+msgid "Next page"
+msgstr "الصفحة التالية"
+
+#: src/pages/components/History.tsx:276
+msgctxt "options:history"
+msgid "Previous page"
+msgstr "الصفحة السابقة"
+
+#: src/pages/components/History.tsx:314
+msgctxt "options:history"
+msgid "Refresh"
+msgstr "تحديث"
+
+#: src/pages/components/History.tsx:546
+msgctxt "options:history"
+msgid "The history file has been imported successfully."
+msgstr "تم استيراد ملف السجل بنجاح."
+
+#: src/pages/components/History.tsx:395
+msgctxt "options:history:input:placeholder"
+msgid "Username"
+msgstr "اسم المستخدم"
+
+#: src/pages/components/History.tsx:134
+msgctxt "options:history:mediaType"
+msgid "Image"
+msgstr "صورة"
+
+#: src/pages/components/History.tsx:140
+#: src/pages/components/History.tsx:143
+msgctxt "options:history:mediaType"
+msgid "Mixed"
+msgstr "مختلط"
+
+#: src/pages/components/History.tsx:137
+msgctxt "options:history:mediaType"
+msgid "Video"
+msgstr "فيديو"
+
+#: src/pages/components/History.tsx:410
+msgctxt "options:history:mediaType:option"
+msgid "All"
+msgstr "الكل"
+
+#: src/pages/components/History.tsx:413
+msgctxt "options:history:mediaType:option"
+msgid "Image"
+msgstr "صورة"
+
+#: src/pages/components/History.tsx:419
+msgctxt "options:history:mediaType:option"
+msgid "Mixed"
+msgstr "مختلط"
+
+#: src/pages/components/History.tsx:416
+msgctxt "options:history:mediaType:option"
+msgid "Video"
+msgstr "فيديو"
+
+#: src/pages/components/History.tsx:402
+msgctxt "options:history:select"
+msgid "Select media type"
+msgstr "اختر نوع الوسائط"
+
+#: src/pages/components/History.tsx:203
+msgctxt "options:history:table:head"
+msgid "actions"
+msgstr "الإجراءات"
+
+#: src/pages/components/History.tsx:202
+msgctxt "options:history:table:head"
+msgid "download time"
+msgstr "وقت التنزيل"
+
+#: src/pages/components/History.tsx:201
+msgctxt "options:history:table:head"
+msgid "post time"
+msgstr "وقت النشر"
+
+#: src/pages/components/History.tsx:200
+msgctxt "options:history:table:head"
+msgid "type"
+msgstr "النوع"
+
+#: src/pages/components/History.tsx:199
+msgctxt "options:history:table:head"
+msgid "user"
+msgstr "المستخدم"
+
+#: src/pages/app/Options.tsx:113
+#: src/pages/components/SideMenu.tsx:72
+msgctxt "options:sideMenu"
+msgid "About"
+msgstr "حول"
+
+#: src/pages/app/Options.tsx:97
+#: src/pages/components/SideMenu.tsx:60
+msgctxt "options:sideMenu"
+msgid "Features"
+msgstr "الميزات"
+
+#: src/pages/app/Options.tsx:89
+#: src/pages/app/Popup.tsx:28
+#: src/pages/components/SideMenu.tsx:54
+msgctxt "options:sideMenu"
+msgid "General"
+msgstr "عام"
+
+#: src/pages/app/Options.tsx:102
+#: src/pages/app/Popup.tsx:44
+#: src/pages/components/SideMenu.tsx:66
+msgctxt "options:sideMenu"
+msgid "History"
+msgstr "السجل"
+
+#: src/pages/components/PopupFeatureBlock.tsx:40
+msgctxt "popup"
+msgid "Auto-Reveal NSFW"
+msgstr "إظهار المحتوى الحساس تلقائيًا"
+
+#: src/pages/components/PopupFeatureBlock.tsx:45
+msgctxt "popup"
+msgid "Video thumbnail"
+msgstr "الصورة المصغرة للفيديو"

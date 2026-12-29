@@ -1,0 +1,494 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: mediadl (4.5.15)\n"
+"POT-Creation-Date: 2026-12-29 08:35+0100\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.5\n"
+
+msgctxt "app"
+msgid "appDesc"
+msgstr "트위터 또는 TweetDeck에서 비디오와 이미지를 한 번의 클릭으로 다운로드하세요."
+
+msgctxt "app"
+msgid "appName"
+msgstr "MediaDL"
+
+#: src/helpers/notificationConfig.ts:123
+msgctxt "notification:download"
+msgid "API Rate limit exceeded."
+msgstr "API 속도 제한을 초과했습니다."
+
+#: src/helpers/notificationConfig.ts:70
+msgctxt "notification:download"
+msgid "Download failed"
+msgstr "다운로드 실패"
+
+#: src/helpers/notificationConfig.ts:63
+msgctxt "notification:download"
+msgid "Media in {{account}}({{tweet-id}}) download failed."
+msgstr "{{account}}({{tweet-id}})의 미디어 다운로드에 실패했습니다."
+
+#: src/helpers/notificationConfig.ts:122
+msgctxt "notification:download"
+msgid "Too many requests"
+msgstr "너무 많은 요청"
+
+#: src/helpers/notificationConfig.ts:184
+msgctxt "notification:parseTweetInfo"
+msgid "Failed to parse tweet information"
+msgstr "트윗 정보 파싱 실패"
+
+#: src/helpers/notificationConfig.ts:188
+msgctxt "notification:parseTweetInfo"
+msgid "Failed to parse tweet information. Please report bug to developer."
+msgstr "트윗 정보 파싱에 실패했습니다. 개발자에게 버그를 보고해주세요."
+
+#: src/helpers/notificationButton.ts:19
+msgctxt "notification:tweet:button"
+msgid "Retry"
+msgstr "다시 시도"
+
+#: src/helpers/notificationButton.ts:11
+msgctxt "notification:tweet:button"
+msgid "View"
+msgstr "보기"
+
+#: src/helpers/notificationConfig.ts:158
+msgctxt "notification:tweetFetch"
+msgid "Forbidden"
+msgstr "금지됨"
+
+#: src/helpers/notificationConfig.ts:146
+msgctxt "notification:tweetFetch"
+msgid "Please check your login session and your permission."
+msgstr "로그인 세션과 권한을 확인해주세요."
+
+#: src/helpers/notificationConfig.ts:174
+msgctxt "notification:tweetFetch"
+msgid "Please contact with developer."
+msgstr "개발자에게 문의해주세요."
+
+#: src/helpers/notificationConfig.ts:133
+msgctxt "notification:tweetFetch"
+msgid "Reopen the post on X and try again."
+msgstr ""
+
+#: src/helpers/notificationConfig.ts:132
+msgctxt "notification:tweetFetch"
+msgid "The tweet cannot be found"
+msgstr "트윗을 찾을 수 없습니다"
+
+#: src/helpers/notificationConfig.ts:145
+msgctxt "notification:tweetFetch"
+msgid "Unauthorized"
+msgstr "권한 없음"
+
+#: src/helpers/notificationConfig.ts:171
+msgctxt "notification:tweetFetch"
+msgid "Unknown Error ({{code}})"
+msgstr "알 수 없는 오류 ({{code}})"
+
+#: src/helpers/notificationConfig.ts:159
+msgctxt "notification:tweetFetch"
+msgid "Your login session might be expired, please refresh the session."
+msgstr "로그인 세션이 만료되었을 수 있습니다. 페이지를 새로고침해주세요."
+
+#: src/pages/components/About.tsx:91
+msgctxt "options:about"
+msgid "Clean Cache"
+msgstr "캐시 삭제"
+
+#: src/pages/components/About.tsx:46
+msgctxt "options:about"
+msgid "Privacy policy"
+msgstr "개인정보 보호정책"
+
+#: src/pages/components/About.tsx:50
+msgctxt "options:about"
+msgid "Report issues"
+msgstr "문제 보고"
+
+#: src/pages/components/About.tsx:17
+msgctxt "options:about"
+msgid "Version"
+msgstr "버전"
+
+#: src/pages/components/FeatureOptions.tsx:43
+msgctxt "options:features"
+msgid "Auto-reveal sensitive content"
+msgstr "민감한 콘텐츠 자동 표시"
+
+#: src/pages/components/FeatureOptions.tsx:61
+msgctxt "options:features"
+msgid "Download the thumbnail when the media is video."
+msgstr "미디어가 비디오일 때 썸네일을 다운로드합니다."
+
+#: src/pages/components/FeatureOptions.tsx:60
+msgctxt "options:features"
+msgid "Download video thumbnail"
+msgstr "비디오 썸네일 다운로드"
+
+#: src/pages/components/FeatureOptions.tsx:53
+msgctxt "options:features"
+msgid "Keyboard shortcut"
+msgstr "키보드 단축키"
+
+#: src/pages/components/FeatureOptions.tsx:20
+msgctxt "options:features"
+msgid "Use keyboard shortcut to trigger download."
+msgstr "키보드 단축키를 사용하여 다운로드를 트리거합니다."
+
+#: src/pages/components/FeatureOptions.tsx:44
+msgctxt "options:features"
+msgid ""
+"When the tweet was flagged as sensitive content, this feature can show the "
+"blurred content automatically."
+msgstr "트윗이 민감한 콘텐츠로 표시되었을 때 이 기능은 흐린 콘텐츠를 자동으로 표시할 수 있습니다."
+
+#: src/pages/components/GeneralOptions.tsx:349
+msgctxt "options:general"
+msgid "Ask where to save files."
+msgstr "파일을 저장할 위치를 묻습니다."
+
+#: src/pages/components/GeneralOptions.tsx:399
+msgctxt "options:general"
+msgid "Create sub-directory"
+msgstr "하위 디렉토리 생성"
+
+#: src/pages/components/GeneralOptions.tsx:401
+msgctxt "options:general"
+msgid ""
+"Create sub-directory under the default download directory. Sub-directory "
+"can be separated with \"/\"."
+msgstr "기본 다운로드 디렉토리 아래에 하위 디렉토리를 생성합니다. 하위 디렉토리는 \"/\"로 구분할 수 있습니다."
+
+#: src/pages/components/GeneralOptions.tsx:366
+msgctxt "options:general"
+msgid "Filename pattern"
+msgstr "파일명 패턴"
+
+#: src/pages/components/GeneralOptions.tsx:441
+msgctxt "options:general"
+msgid "Group Files"
+msgstr "파일 그룹화"
+
+#: src/pages/components/GeneralOptions.tsx:442
+msgctxt "options:general"
+msgid "Group files by the selected attribute."
+msgstr "선택한 속성에 따라 파일을 그룹화합니다."
+
+#: src/pages/hooks/useFilenameSettingsForm.ts:261
+msgctxt "options:general"
+msgid "Invalid directory name. Cannot contain <>:\"\\|?*"
+msgstr "유효하지 않은 디렉토리 이름입니다. <>:\"\\|?* 문자를 포함할 수 없습니다."
+
+#: src/pages/hooks/useFilenameSettingsForm.ts:304
+msgctxt "options:general"
+msgid "Invalid pattern. The pattern must include `Tweet ID` + `Serial` or `Hash`."
+msgstr "유효하지 않은 패턴입니다. 패턴은 `Tweet ID` + `Serial` 또는 `Hash`를 포함해야 합니다."
+
+#: src/pages/components/GeneralOptions.tsx:350
+msgctxt "options:general"
+msgid ""
+"Show the file chooser or not when download is triggered. Recommend to "
+"disable this option."
+msgstr "다운로드가 트리거될 때 파일 선택기를 표시할지 여부입니다. 이 옵션을 비활성화하는 것을 권장합니다."
+
+#: src/pages/components/GeneralOptions.tsx:367
+msgctxt "options:general"
+msgid "You can choose what info to be included in the filename."
+msgstr "파일명에 포함할 정보를 선택할 수 있습니다."
+
+#: src/pages/components/GeneralOptions.tsx:528
+msgctxt "options:general:button"
+msgid "Reset"
+msgstr "초기화"
+
+#: src/pages/components/GeneralOptions.tsx:536
+msgctxt "options:general:button"
+msgid "Save"
+msgstr "저장"
+
+#: src/pages/components/GeneralOptions.tsx:454
+#: src/pages/components/GeneralOptions.tsx:72
+msgctxt "options:general:filenameToken"
+msgid "Account"
+msgstr "계정"
+
+#: src/pages/components/GeneralOptions.tsx:457
+#: src/pages/components/GeneralOptions.tsx:78
+msgctxt "options:general:filenameToken"
+msgid "Account ID"
+msgstr "계정 ID"
+
+#: src/pages/components/GeneralOptions.tsx:102
+msgctxt "options:general:filenameToken"
+msgid "Download Date"
+msgstr "다운로드 날짜"
+
+#: src/pages/components/GeneralOptions.tsx:150
+msgctxt "options:general:filenameToken"
+msgid "Download Date (UTC)"
+msgstr "다운로드 날짜 (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:108
+msgctxt "options:general:filenameToken"
+msgid "Download Datetime"
+msgstr "다운로드 날짜 시간"
+
+#: src/pages/components/GeneralOptions.tsx:156
+msgctxt "options:general:filenameToken"
+msgid "Download Datetime (UTC)"
+msgstr "다운로드 날짜 시간 (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:120
+msgctxt "options:general:filenameToken"
+msgid "Download Timestamp"
+msgstr "다운로드 타임스탬프"
+
+#: src/pages/components/GeneralOptions.tsx:114
+msgctxt "options:general:filenameToken"
+msgid "Download_Datetime"
+msgstr "다운로드_날짜_시간"
+
+#: src/pages/components/GeneralOptions.tsx:165
+msgctxt "options:general:filenameToken"
+msgid "Download_Datetime (UTC)"
+msgstr "다운로드_날짜_시간 (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:90
+msgctxt "options:general:filenameToken"
+msgid "Hash"
+msgstr "해시"
+
+#: src/pages/components/GeneralOptions.tsx:96
+msgctxt "options:general:filenameToken"
+msgid "Serial"
+msgstr "일련번호"
+
+#: src/pages/components/GeneralOptions.tsx:126
+msgctxt "options:general:filenameToken"
+msgid "Tweet Date"
+msgstr "트윗 날짜"
+
+#: src/pages/components/GeneralOptions.tsx:174
+msgctxt "options:general:filenameToken"
+msgid "Tweet Date (UTC)"
+msgstr "트윗 날짜 (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:132
+msgctxt "options:general:filenameToken"
+msgid "Tweet Datetime"
+msgstr "트윗 날짜 시간"
+
+#: src/pages/components/GeneralOptions.tsx:180
+msgctxt "options:general:filenameToken"
+msgid "Tweet Datetime (UTC)"
+msgstr "트윗 날짜 시간 (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:84
+msgctxt "options:general:filenameToken"
+msgid "Tweet ID"
+msgstr "트윗 ID"
+
+#: src/pages/components/GeneralOptions.tsx:144
+msgctxt "options:general:filenameToken"
+msgid "Tweet Timestamp"
+msgstr "트윗 타임스탬프"
+
+#: src/pages/components/GeneralOptions.tsx:138
+msgctxt "options:general:filenameToken"
+msgid "Tweet_Datetime"
+msgstr "트윗_날짜_시간"
+
+#: src/pages/components/GeneralOptions.tsx:189
+msgctxt "options:general:filenameToken"
+msgid "Tweet_Datetime (UTC)"
+msgstr "트윗_날짜_시간 (UTC)"
+
+#: src/pages/components/GeneralOptions.tsx:213
+msgctxt "options:general:filenameTokenGroup"
+msgid "Download time"
+msgstr "다운로드 시간"
+
+#: src/pages/components/GeneralOptions.tsx:205
+msgctxt "options:general:filenameTokenGroup"
+msgid "Tweet info"
+msgstr "트윗 정보"
+
+#: src/pages/components/GeneralOptions.tsx:209
+msgctxt "options:general:filenameTokenGroup"
+msgid "Tweet time"
+msgstr "트윗 시간"
+
+#: src/pages/components/History.tsx:528
+msgctxt "options:history"
+msgid "Are you sure you want to import this history file?"
+msgstr "이 히스토리 파일을 가져오시겠습니까?"
+
+#: src/pages/components/History.tsx:510
+msgctxt "options:history"
+msgid ""
+"Cannot access the selected file. Please grant permission to read the file "
+"and try again."
+msgstr "선택한 파일에 액세스할 수 없습니다. 파일을 읽을 수 있는 권한을 부여한 후 다시 시도해주세요."
+
+#: src/pages/components/History.tsx:342
+#: src/pages/components/History.tsx:347
+msgctxt "options:history"
+msgid "Export"
+msgstr "내보내기"
+
+#: src/pages/components/History.tsx:654
+msgctxt "options:history"
+msgid "Failed to export file."
+msgstr "파일 내보내기에 실패했습니다."
+
+#: src/pages/components/History.tsx:541
+msgctxt "options:history"
+msgid "Failed to import file."
+msgstr "파일 가져오기에 실패했습니다."
+
+#: src/pages/components/History.tsx:333
+#: src/pages/components/History.tsx:339
+msgctxt "options:history"
+msgid "Import"
+msgstr "가져오기"
+
+#: src/pages/components/History.tsx:538
+msgctxt "options:history"
+msgid "Invalid format."
+msgstr "유효하지 않은 형식입니다."
+
+#: src/pages/components/History.tsx:292
+msgctxt "options:history"
+msgid "Next page"
+msgstr "다음 페이지"
+
+#: src/pages/components/History.tsx:276
+msgctxt "options:history"
+msgid "Previous page"
+msgstr "이전 페이지"
+
+#: src/pages/components/History.tsx:314
+msgctxt "options:history"
+msgid "Refresh"
+msgstr "새로고침"
+
+#: src/pages/components/History.tsx:546
+msgctxt "options:history"
+msgid "The history file has been imported successfully."
+msgstr "히스토리 파일을 성공적으로 가져왔습니다."
+
+#: src/pages/components/History.tsx:395
+msgctxt "options:history:input:placeholder"
+msgid "Username"
+msgstr "사용자명"
+
+#: src/pages/components/History.tsx:134
+msgctxt "options:history:mediaType"
+msgid "Image"
+msgstr "이미지"
+
+#: src/pages/components/History.tsx:140
+#: src/pages/components/History.tsx:143
+msgctxt "options:history:mediaType"
+msgid "Mixed"
+msgstr "혼합"
+
+#: src/pages/components/History.tsx:137
+msgctxt "options:history:mediaType"
+msgid "Video"
+msgstr "비디오"
+
+#: src/pages/components/History.tsx:410
+msgctxt "options:history:mediaType:option"
+msgid "All"
+msgstr "모두"
+
+#: src/pages/components/History.tsx:413
+msgctxt "options:history:mediaType:option"
+msgid "Image"
+msgstr "이미지"
+
+#: src/pages/components/History.tsx:419
+msgctxt "options:history:mediaType:option"
+msgid "Mixed"
+msgstr "혼합"
+
+#: src/pages/components/History.tsx:416
+msgctxt "options:history:mediaType:option"
+msgid "Video"
+msgstr "비디오"
+
+#: src/pages/components/History.tsx:402
+msgctxt "options:history:select"
+msgid "Select media type"
+msgstr "미디어 유형 선택"
+
+#: src/pages/components/History.tsx:203
+msgctxt "options:history:table:head"
+msgid "actions"
+msgstr "작업"
+
+#: src/pages/components/History.tsx:202
+msgctxt "options:history:table:head"
+msgid "download time"
+msgstr "다운로드 시간"
+
+#: src/pages/components/History.tsx:201
+msgctxt "options:history:table:head"
+msgid "post time"
+msgstr "게시 시간"
+
+#: src/pages/components/History.tsx:200
+msgctxt "options:history:table:head"
+msgid "type"
+msgstr "유형"
+
+#: src/pages/components/History.tsx:199
+msgctxt "options:history:table:head"
+msgid "user"
+msgstr "사용자"
+
+#: src/pages/app/Options.tsx:113
+#: src/pages/components/SideMenu.tsx:72
+msgctxt "options:sideMenu"
+msgid "About"
+msgstr "정보"
+
+#: src/pages/app/Options.tsx:97
+#: src/pages/components/SideMenu.tsx:60
+msgctxt "options:sideMenu"
+msgid "Features"
+msgstr "기능"
+
+#: src/pages/app/Options.tsx:89
+#: src/pages/app/Popup.tsx:28
+#: src/pages/components/SideMenu.tsx:54
+msgctxt "options:sideMenu"
+msgid "General"
+msgstr "일반"
+
+#: src/pages/app/Options.tsx:102
+#: src/pages/app/Popup.tsx:44
+#: src/pages/components/SideMenu.tsx:66
+msgctxt "options:sideMenu"
+msgid "History"
+msgstr "히스토리"
+
+#: src/pages/components/PopupFeatureBlock.tsx:40
+msgctxt "popup"
+msgid "Auto-Reveal NSFW"
+msgstr "민감 미디어 자동 표시"
+
+#: src/pages/components/PopupFeatureBlock.tsx:45
+msgctxt "popup"
+msgid "Video thumbnail"
+msgstr "비디오 썸네일"
