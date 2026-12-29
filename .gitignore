@@ -6,6 +6,8 @@ temp/
 *.crx
 *.pem
 *.zip
+*.xpi
+__pycache__/
 /*.html
 *.psd
 *.ai

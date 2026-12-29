@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+
+- Build and verify a Firefox ZIP or XPI in `~/Downloads` with `python3 tools/package-preview.py`.
+
 ### Changed
 
 - Fork MediaDL from TwitterMediaHarvest at e67ee78. The older releases below refer to upstream.
